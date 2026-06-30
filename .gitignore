@@ -7,3 +7,4 @@ data/raw/
 *.kaggle/
 .DS_Store
 *.log
+agents/.adk/ 
